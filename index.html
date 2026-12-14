@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cold Start">
 <meta property="og:title" content="About Page Autopsy">
-<meta property="og:description" content="Paste an About page. It names the usual failures, quotes the line that proves each one, and says what already works.">
+<meta property="og:description" content="Paste an About page. It names the usual failures, quotes the line that triggered each one where there is one, and says what already works.">
 <meta property="og:url" content="https://coldstartkits.github.io/about-page-autopsy/">
 <meta property="og:image" content="https://coldstartkits.github.io/about-page-autopsy/about-page-autopsy.png">
 <meta property="og:image:type" content="image/png">
@@ -17,7 +17,7 @@
 <meta property="og:image:alt" content="An About page with three failing lines marked.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="About Page Autopsy">
-<meta name="twitter:description" content="Paste an About page. It names the usual failures, quotes the line that proves each one, and says what already works.">
+<meta name="twitter:description" content="Paste an About page. It names the usual failures, quotes the line that triggered each one where there is one, and says what already works.">
 <meta name="twitter:image" content="https://coldstartkits.github.io/about-page-autopsy/about-page-autopsy.png">
 <style>
   :root { --ink:#14171a; --paper:#fbfaf7; --muted:#5c646b; --rule:#d8d3c8; --flag:#8c2f1f; --good:#2c5f45; }
@@ -43,7 +43,7 @@
 <body>
 <main>
   <h1>About Page Autopsy</h1>
-  <p class="sub">Paste a page, or run it on the page you are looking at. It names the usual failures, quotes the sentence that proves each one, and says what is already working.</p>
+  <p class="sub">Paste a page, or run it on the page you are looking at. It names the usual failures, quotes the line that triggered each one where there is one, and says what is already working.</p>
 
   <h2>Run it on the page you have open</h2>
   <p>Drag this to your bookmarks bar, then click it on any About page.</p>
@@ -230,7 +230,7 @@ var bmSrc = '(function(){' +
   'var res=A(t);' +
   'var w=document.createElement("div");w.id="apa-overlay";' +
   'w.setAttribute("style","position:fixed;z-index:2147483647;top:0;right:0;width:420px;max-width:92vw;height:100vh;overflow:auto;background:#fbfaf7;color:#14171a;font:15px/1.5 Georgia,serif;box-shadow:-8px 0 40px rgba(0,0,0,.25);padding:22px 20px 60px;text-align:left;");' +
-  'var h=document.createElement("div");h.innerHTML=\'<div style="font:700 12px/1 Liberation Sans,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#5c646b;margin-bottom:10px">About Page Autopsy</div>\'+\'<h2 style="font:700 24px/1.15 Georgia,serif;margin:0 0 16px">\'+ (res.tooShort?"Not enough text on this page":"This page, diagnosed") +\'</h2>\'+\'<div id="apa-body"></div>\'+\'<button id="apa-x" style="position:absolute;top:14px;right:14px;border:0;background:transparent;font:20px/1 Arial;cursor:pointer">×</button>\'+\'<p style="margin-top:24px;padding-top:14px;border-top:1px solid #d8d3c8;font-size:13px;color:#5c646b">The Page Hospital takes one page apart every Saturday.</p>\';' +
+  'var h=document.createElement("div");h.innerHTML=\'<div style="font:700 12px/1 Liberation Sans,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#5c646b;margin-bottom:10px">About Page Autopsy</div>\'+\'<h2 style="font:700 24px/1.15 Georgia,serif;margin:0 0 16px">\'+ (res.tooShort?"Not enough text on this page":"This page, diagnosed") +\'</h2>\'+\'<div id="apa-body"></div>\'+\'<button id="apa-x" style="position:absolute;top:14px;right:14px;border:0;background:transparent;font:20px/1 Arial;cursor:pointer">×</button>\'+\'<p style="margin-top:24px;padding-top:14px;border-top:1px solid #d8d3c8;font-size:13px;color:#5c646b">Paste another page, or use the bookmarklet on a live one.</p>\';' +
   'w.appendChild(h);document.documentElement.appendChild(w);' +
   'var body=document.getElementById("apa-body");' +
   'R(res, body);' +
