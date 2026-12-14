@@ -137,7 +137,7 @@ function autopsy(rawText) {
   var numbers = flat.match(new RegExp('\\b(\\d+[\\d,.]*|' + numWord + ')\\s*(and a half\\s+)?' + unit + '(?![a-z])', 'gi')) || [];
   var loose = flat.match(new RegExp('\\b(a|an|one|two|three|ten|fifteen)\\s+(day|week|month|hour|minute)\\b', 'gi')) || [];
   if (!numbers.length && loose.length) { numbers = loose; }
-  var money = /\b[£$€]\s?\d/.test(flat);
+  var money = /[£$€]\s?\d/.test(flat);
   if (!numbers.length && !money) {
     add('Nothing countable anywhere on the page', null,
         'One real number beats a paragraph of adjectives: how many, how long, how much, how often.');
