@@ -158,7 +158,7 @@ function autopsy(rawText) {
   }
 
   /* 6. next step */
-  var cta = /\b(book|call|email|get in touch|start|see|download|order|buy|enquire|inquire|request|sign up)\b/i;
+  var cta = /\b(book|call|email|get in touch|download|order|buy|enquire|inquire|request|sign up)\b/i;
   var head = flat.slice(0, 700);
   var ctaLine = null;
   var candidates = lines.concat(sents);
